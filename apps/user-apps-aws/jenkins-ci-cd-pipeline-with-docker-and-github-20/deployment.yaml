@@ -19,7 +19,7 @@ spec:
         - name: ghcr-pull-secret
       containers:
         - name: web
-          image: ghcr.io/hachemn/jenkins-ci-cd-pipeline-with-docker-and-github-20:49
+          image: ghcr.io/hachemn/jenkins-ci-cd-pipeline-with-docker-and-github-20:50
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
